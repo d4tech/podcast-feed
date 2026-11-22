@@ -40,5 +40,11 @@
     "title": "News / Discover feed ranking",
     "description": "A two-voice system design revision: a host explains and a curious learner attempts the recall questions first. It opens with the one-sentence framing and the read API, then the objective (satisfied engagement, not clicks) and the sizing by counting zeros. After the high-level design (pull-based, two-stage funnel) it sweeps seven areas out loud with the mnemonic 'Do We Cache For Speed? Sure, Trade-offs.' before going deep. The deep dives cover five candidate sources and the deadline mixer, story clustering with SimHash and the pigeonhole trick, features and the training-serving skew guard, multi-task ranking with a value formula, calibration and position bias, MMR re-ranking worked through, exploration and propensities, evaluation and safe change, then scaling, failure modes and curveballs, trade-offs, a lightning round and a one-minute arc across the sweep. 13 chapters.",
     "date": "2026-11-14T09:03:28+05:30"
+  },
+  {
+    "file": "episodes/web-crawler.mp3",
+    "title": "Web crawler",
+    "description": "A two-voice revision of the polite, large-scale web crawler design. It opens with the framing sentence and the platform API, counts the numbers by zeros, sketches the high level and the central decision (shard the frontier by host), then runs the seven-area sweep out loud. Deep dives cover the frontier (front queues, back queues and a heap, on disk with leased shard ownership), politeness (adaptive delay, robots.txt, shared IPs, DNS and redirects), the URL-seen test with Bloom filters and batched merges, exact and near-duplicate content dedup with SimHash, the webtable row and change stream, and recrawl scheduling. Then scaling bottlenecks, four curveballs, safe change and non-core concerns, one-minute explanations of Count-Min and Space-Saving, a lightning round and the one-minute arc. 20 chapters.",
+    "date": "2026-11-22T18:03:55+05:30"
   }
 ]
