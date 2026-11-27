@@ -16,6 +16,16 @@
     </itunes:owner>
     <itunes:image href="https://d4tech.github.io/podcast-feed/cover.png"/>
     <item>
+      <title>RAG system</title>
+      <description>A retrieval-augmented generation design for question answering over a changing private document corpus, grounded with per-claim citations. Covers the framing sentence and API, driving requirements of latency, freshness and groundedness, the seven-area design sweep, chunking strategy and its downstream effects, hybrid BM25-plus-vector retrieval fused by reciprocal rank, a cross-encoder reranking cascade with a fallback, real-time freshness via a change stream keyed by document ID, citation grounding checked by a deterministic validator, stage-wise evaluation against a golden set with LLM autoraters checked against humans, GPU scaling for the vector index and reranker, the prefill/decode latency conflict and how streaming resolves it, prompt-injection and PII guardrails, four curveballs, and the full trade-off list. 25 chapters.</description>
+      <enclosure url="https://d4tech.github.io/podcast-feed/episodes/rag-system.mp3" length="53821417" type="audio/mpeg"/>
+      <guid isPermaLink="false">episodes/rag-system.mp3</guid>
+      <pubDate>Fri, 27 Nov 2026 21:38:00 +0530</pubDate>
+      <itunes:duration>00:56:03</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Web crawler</title>
       <description>A two-voice revision of the polite, large-scale web crawler design. It opens with the framing sentence and the platform API, counts the numbers by zeros, sketches the high level and the central decision (shard the frontier by host), then runs the seven-area sweep out loud. Deep dives cover the frontier (front queues, back queues and a heap, on disk with leased shard ownership), politeness (adaptive delay, robots.txt, shared IPs, DNS and redirects), the URL-seen test with Bloom filters and batched merges, exact and near-duplicate content dedup with SimHash, the webtable row and change stream, and recrawl scheduling. Then scaling bottlenecks, four curveballs, safe change and non-core concerns, one-minute explanations of Count-Min and Space-Saving, a lightning round and the one-minute arc. 20 chapters.</description>
       <enclosure url="https://d4tech.github.io/podcast-feed/episodes/web-crawler.mp3" length="41704260" type="audio/mpeg"/>
